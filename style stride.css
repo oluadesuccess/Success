@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    color: #ffffff;s
+    
+}
+
+nav{
+    display: flex;
+    background-color: #000000;
+    color: #ffffff;
+    
+}
+
+ul{
+ display: flex;
+ align-items: center;
+margin-left: 500px;
+
+}
+li{
+    list-style: none;
+    margin-left: 40px;
+    font-family: Comic Sans MS;
+    
+  
+}
+li:hover{
+    
+    border-bottom: solid white;
+    padding-bottom: 5px;
+    transition-duration: 2s;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+    
+}
+.bb{
+    margin-left: 40px;
+    border-radius: 8%;
+    padding: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #000000;
+    border-color: #ffffff;
+    color: #ffffff;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.bb:hover{
+    background-color: #ffffff;
+    color: #000000;
+    transition-duration: 1.5s;
+}
+.stride{
+    padding-left: 50px;
+    margin-top: 10px;
+    font-style: normal;
+    font-size: 25px;
+    font-family: Comic Sans MS;
+}
+.all{
+    display: flex;
+    margin-left: 50px;
+    margin-top: 50px;
+    
+}
+.hh{
+    font-size: 50px;
+
+}
+.pp{
+    font-size: 18px;
+    text-justify: distribute-all-lines;
+    
+}
+img{
+    
+    height: 500px;
+    margin-right: 200px;
+    
+}
+.bbb{
+    
+    border-radius: 8%;
+    padding: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #000000;
+    border-color: #ffffff;
+    color: #ffffff;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    margin-right: 20px;
+}
+.fff{
+    
+    border-radius: 8%;
+    padding: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #000000;
+    border-color: #ffffff;
+    color: #ffffff;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.bbb:hover{
+    background-color: #ffffff;
+    color: #000000;
+    transition-duration: 1.5s;
+}
+.fff:hover{
+    background-color: #ffffff;
+    color: #000000;
+    transition-duration: 1.5s;
+}
+.rrr{
+display: flex;
+margin-right: 50px;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-size: 15px;
+margin-top: 50px;
+}
+.ss{
+    font-size: 10px;
+}
+.ii{
+    display: flex;
+    margin-left: 50px;
+}
+i{
+    margin-right: 100px;
+}
+.alll{
+    display: flex;
+}
+.iii{
+    margin-left: 385px;
+}

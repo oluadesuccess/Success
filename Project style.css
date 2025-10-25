@@ -1,0 +1,141 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+ul{
+    background-color: black;
+    display: flex;
+}
+li{
+    list-style: none;
+    margin-left: 20px;
+    padding: 5px;
+}
+li:hover{
+    background-color: #ececec;
+    transition-duration: 3s;
+    
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.mama{
+    background-color: #caf0f8;
+    
+}
+    
+.mama2{
+    display: flex;
+    padding-top: 20px;
+    margin-right: 10px;
+    margin-left: 10px;
+    
+}
+
+p{
+    padding-top: 20px;
+    font-weight: bold;
+}
+.papa{
+    margin-left: 88%;
+    margin-top: -20px;
+    
+}
+button{
+    margin-left: 10px;
+    padding-left: 10px;
+       
+}
+.sis{
+    padding-top: 20px;
+    padding-right: 200px;
+}
+.bro{
+    padding-top: 20px;
+}
+.mum{
+    padding-right: 120px;
+}
+input{
+    padding: 10px;
+    padding-right: 250px;
+}
+.ff{color: white;
+    display: flex;
+   margin-top: 30px;
+    background-color: #003049;
+}
+.tt{
+   border-left: solid;
+   border-width: 1px;
+   padding: 10px;
+}
+
+.tt:hover{
+    background-color: #0077b6;
+}
+video{
+    background-color: #003049;
+    
+}
+.in{
+    background-color: #0077b6;
+}
+.daddy{
+    display: flex;
+    margin: 500px;
+    margin-left: -30px;
+    margin-right: -100px;
+    margin-top: 5px;
+    background-color: white;
+    padding-right: 100px;
+    padding-left: 100px;
+
+    
+}
+button{
+    width: fit-content;
+    text-align: left;
+    margin-bottom: 10px;
+}
+.mummy{
+    width: 450px;
+    background-color: white;
+    border-right: solid;
+    border-right-style: dashed;
+    border-width: 1px;
+    border-left: solid;
+    border-left-style: dashed;
+    border-width: 1px;
+    border-right-color: gray;
+    border-left-color: gray;
+    padding: 50px;
+
+}
+.tips{
+    margin-left: 100px;
+    font-size: smaller;
+    border-right: solid;
+    border-right-style: dashed;
+    border-width: 1px;
+border-right-color: gray;
+padding: 50px;
+}
+.one{
+    background-color: white;
+    border-right: solid;
+    border-right-style: dashed;
+    border-width: 1px;
+border-right-color: gray;
+padding: 50px;
+}
+.ttt{
+    background-color: #1b1a1a;
+    color: white;
+    padding: 50px;
+    
+}
+.All{
+    background-color: rgb(187, 178, 178);
+}

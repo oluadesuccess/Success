@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>University Vision & Mission</title>
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .all {
+            display: flex;
+            margin-left: 100px;
+            font-size: 14px;
+            padding: 13px;
+        }
+
+        .box2 {
+            margin-left: 500px;
+        }
+
+        .box3 {
+            margin-left: 50px;
+        }
+
+        .box4 {
+            margin-left: 50px;
+        }
+
+        i {
+            color: #420779;
+            margin-left: 5px;
+            size: 10px;
+        }
+
+        nav {
+            display: flex;
+            background-color: #4b2774;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+            transition: background-color 0.3s;
+            z-index: 1000; 
+        }
+        nav:hover{
+            background-color: rgb(75, 118, 158);
+            transition-duration: 3s;
+        }
+
+        li {
+            list-style: none;
+            margin-left: 30px;
+        }
+
+        ul {
+            display: flex;
+            margin-left: 400px;
+            margin-top: 30px;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        li:hover {
+            color: red;
+            border-bottom: solid;
+            border-bottom-color: red;
+            transition-duration: 1s;
+        }
+
+        button {
+            margin-left: 30px;
+            margin-bottom: 20px;
+            margin-top: 20px;
+            background-color: red;
+            color: white;
+            padding: 10px;
+            border-color: red;
+        }
+
+        .slider {
+            overflow: hidden;
+            position: relative;
+            width: 100%;
+            height: 700px; 
+        }
+
+        .slide {
+            position: absolute;
+            width: 100%;
+            height: auto;
+            opacity: 0;
+            animation: slide 10s linear infinite;
+        }
+
+        @keyframes slide {
+            0% { opacity: 0; }
+            5% { opacity: 1; }
+            45% { opacity: 1; }
+            50% { opacity: 0; }
+            100% { opacity: 0; }
+        }
+
+        .slide:nth-child(2) {
+            animation-delay: 5s; 
+        }
+
+        .stats {
+            background-color: #4b2774;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-left: 200px;
+            margin-right: 200px;
+            margin-top: -200px;
+            z-index: 1;
+            position: relative;
+        }
+
+        .number {
+            font-size: 5em;
+            margin: 0;
+            margin-left: 30px;
+        }
+
+        .label {
+            font-size: 1.5em;
+            margin: 10px 0;
+            margin-left: 50px;
+        }
+
+        .oneall {
+            text-align: center;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            width: 80%;
+        }
+
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .logo img {
+            max-width: 150px;
+        }
+
+        .content .section {
+            margin-bottom: 20px;
+        }
+
+        .content .section h1 {
+            color: #333;
+            margin-top: 0;
+        }
+
+        .content .section p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .content .section ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .content .section ul li {
+            background-color: #e9ecef;
+            margin: 5px 0;
+            padding: 10px;
+            border-radius: 4px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="all">
+        <p class="box1"><i class="fa fa-rss" aria-hidden="true"></i> Press: McU Treasure Twins</p> 
+        <p class="box2"><i class="fa-solid fa-phone-flip"></i> +234 907 846 7666</p>
+        <p class="box3"><i class="fa-solid fa-envelope-open"></i> Check Mail</p>
+        <p class="box4">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i style="margin-left: 10px;" class="fa-brands fa-twitter"></i>
+            <i style="margin-left: 10px;" class="fa-brands fa-youtube"></i>
+            <i style="margin-left: 10px;" class="fa-brands fa-linkedin-in"></i>
+            <i style="margin-left: 10px;" class="fa-brands fa-instagram"></i>
+        </p>
+    </div> 
+    <nav id="navbar"> 
+        <img src="img/The_McPherson_University_logo-e1704204054491-284x300.jpg" style="margin-left: 100px;" width="70px">
+        <ul>
+            <a href="index.html"><li>HOME</li></a>
+            <a href="index.html"><li>IN FOCUS</li></a>
+            <a href="index.html"><li>ADMISSIONS</li></a>
+            <a href="index.html"><li>CAMPUS</li></a>
+            <a href="index.html"><li>ACADEMICS</li></a>
+        </ul>
+        <button>E-PORTAL</button>
+    </nav>
+    <div class="slider"> 
+        <img src="img/1.png" alt="Image 1" class="slide"> 
+        <img src="img/2.png" alt="Image 2" class="slide"> 
+        <img src="img/Matric-1.jpg" alt="Image 3" class="slide"> 
+    </div>
+    <div class="stats">
+        <div>
+            <p class="number">1</p>
+            <p class="label">UNIVERSITY</p>
+        </div>
+        <div>
+            <p class="number">6</p>
+            <p class="label">COLLEGES</p>
+        </div>
+        <div>
+            <p class="number">23</p>
+            <p class="label">DEPARTMENTS</p>
+        </div>
+        <div>
+            <p class="number">2561</p>
+            <p class="label">CHAMPIONS</p>
+        </div>
+    </div>
+    <div class="oneall">
+        <p>McPherson University is a distinct and vision- <br>
+        driven, leaders-producing Institution that is highly committed to providing a world class education to students from various tribes and races in Nigeria and beyond.</p>
+    </div>
+    <div class="container">
+        <div class="logo">
+            <img src="img/The_McPherson_University_logo-e1704204054491-284x300.jpg" alt="University Logo">
+        </div>
+        <div class="content">
+            <div class="section">
+                <h1>Our Vision</h1>
+                <p>To build a People of Excellence and Integrity for Service.</p>
+            </div>
+            <div class="section">
+                <h1>Our Mission</h1>
+                <p>To provide qualitative, functional, and sound education with Godly virtues that will prepare men and women for leadership and positive impact on society.</p>
+            </div>
+            <div class="section">
+                <h1>Core Values</h1>
+                <ul>
+                    <li>Knowledge</li>
+                    <li>Integrity</li>
+                    <li>Service</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
